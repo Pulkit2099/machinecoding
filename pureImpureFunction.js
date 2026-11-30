@@ -5,3 +5,13 @@ function add(a,b)
     return a+b
 }
 console.log(add(2,5))
+
+// impure function jo ki external variable ko modify krta hai --is example me total variable ki value modify hogai 
+
+let total=2
+function add(a)
+{
+    total= a+total
+    return total
+}
+console.log(add(3))
