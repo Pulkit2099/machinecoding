@@ -65,3 +65,14 @@ console.log(Infinity === Infinity); // true
 
 console.log(-Infinity == Infinity); // false
 // ------------
+
+
+// 11. Special Mixed Examples
+console.log(false == "0");     // true
+console.log(true == "1");      // true
+
+console.log("5" == true);      // false
+console.log("0" == false);     // true
+
+console.log(null === null);    // true
+console.log(undefined === undefined); // true
