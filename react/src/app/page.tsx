@@ -8,6 +8,13 @@ const TOPICS = [
       "Output-based questions: kitne re-renders, final value kya, aur kyun. Live demo ke saath.",
     tag: "Ready",
   },
+  {
+    href: "/rendering",
+    title: "Rendering & Memoization",
+    description:
+      "React.memo, useMemo, useCallback, key prop aur re-render rules par practice.",
+    tag: "Ready",
+  },
 ];
 
 export default function Home() {
