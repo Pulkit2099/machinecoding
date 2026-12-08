@@ -15,6 +15,13 @@ const TOPICS = [
       "React.memo, useMemo, useCallback, key prop aur re-render rules par practice.",
     tag: "Ready",
   },
+  {
+    href: "/usedeffect",
+    title: "useEffect & Dependency Array",
+    description:
+      "Side effects, cleanup, dependency array aur infinite loops par practice.",
+    tag: "Ready",
+  },
 ];
 
 export default function Home() {
